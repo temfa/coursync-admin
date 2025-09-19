@@ -1,0 +1,30 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+}
+
+.container>h2 {
+    color: #101928;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.container button {
+    padding: 10px 16px;
+    width: 100%;
+    border-radius: 8px;
+    background-color: #034592;
+    border: 1px solid #034592;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    color: #FFFFFF;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+}

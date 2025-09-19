@@ -1,0 +1,259 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0px 32px;
+}
+
+.top div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.top h2 {
+    color: #101928;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 38px;
+    letter-spacing: 0%;
+}
+
+.top p {
+    color: #475367;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+.top button {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background-color: #034592;
+    border: 1px solid #034592;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    color: #FFFFFF;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+.middle {
+    padding: 0px 32px;
+}
+
+.middle div {
+    display: flex;
+    background-color: #F0F2F5;
+    padding: 2px;
+    border-radius: 8px;
+    width: fit-content;
+}
+
+.middle div p {
+    padding: 6px 16px;
+    color: #1D2739;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.scheduleContainer {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.timeHeaderRow {
+    display: flex;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.emptyCorner {
+    width: 120px;
+    min-width: 120px;
+    background-color: #ffffff;
+}
+
+.timeHeaders {
+    display: flex;
+    flex: 1;
+}
+
+.timeHeader {
+    flex: 1;
+    padding: 16px 8px;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    border-left: 1px solid #f3f4f6;
+}
+
+.dayRow {
+    display: flex;
+    border-bottom: 1px solid #e5e7eb;
+    min-height: 120px;
+    position: relative;
+}
+
+.dayRow:last-child {
+    border-bottom: none;
+}
+
+.dayLabel {
+    width: 120px;
+    min-width: 120px;
+    padding: 24px 16px;
+    font-weight: 500;
+    color: #374151;
+    background-color: #ffffff;
+    border-right: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    font-size: 0.875rem;
+}
+
+.timeGrid {
+    flex: 1;
+    position: relative;
+    display: flex;
+}
+
+.timeColumn {
+    flex: 1;
+    border-left: 1px solid #f3f4f6;
+    min-height: 120px;
+}
+
+.timeColumn:first-child {
+    border-left: none;
+}
+
+.timeSlot {
+    position: absolute;
+    border-radius: 4px;
+    padding: 6px 8px;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 32px;
+    margin: 1px 0;
+}
+
+.timeSlot:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.timeSlotCode {
+    font-weight: 700;
+    margin-bottom: 2px;
+    font-size: 0.75rem;
+    line-height: 1;
+}
+
+.timeSlotTime {
+    font-size: 0.625rem;
+    opacity: 0.95;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.weekSelector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.weekLabel {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.weekDropdown {
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-size: 0.875rem;
+    color: #374151;
+    cursor: pointer;
+}
+
+.create {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: flex-end;
+}
+
+.buttons {
+    display: flex;
+    gap: 16px
+}
+
+.buttons button:first-child {
+    padding: 8px 24px;
+    border: 1px solid #D0D5DD;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    color: #344054;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    cursor: pointer;
+}
+
+.buttons button:last-child {
+    padding: 10px 16px;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    border-radius: 8px;
+    color: white;
+    border: none;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    cursor: pointer
+}
+
+.createForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.double {
+    display: flex;
+    gap: 16px;
+}
