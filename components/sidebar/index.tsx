@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import styles from "./styles.module.css";
 import { sidebarNav } from "@/utils/data";
 import Link from "next/link";
@@ -9,7 +9,12 @@ import { usePathname } from "next/navigation";
 import { LecturersSvg } from "@/svgs/lecturers";
 
 export const Sidebar = () => {
-  const user = localStorage.getItem("user");
+  const [user, setUser] = useState<string | null>(null);
+
+  useEffect(() => {
+    const stored = localStorage.getItem("user");
+    setUser(stored);
+  }, []);
   const pathname = usePathname();
   return (
     <div className={styles.container}>
